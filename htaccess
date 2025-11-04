@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Ensure that the RewriteEngine is enabled
+
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+# Checks if the domain does NOT start with www.
+
+RewriteRule ^(.*)$ https://www.%{HTTP_HOST}/$1 [R=301,L]
+# Redirects to the www version of the URL, maintaining the path and query string.

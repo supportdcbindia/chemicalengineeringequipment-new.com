@@ -1,0 +1,2 @@
+Time : 00:16:10
+SQLSTATE[HY000] [1045] ProxySQL Error: Access denied for user 'u545326384_verito'@'localhost' (using password: YES)

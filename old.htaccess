@@ -1,0 +1,47 @@
+RewriteEngine On
+RewriteCond %{SERVER_PORT} 80
+RewriteCond %{HTTP_HOST} ^(www\.)?veritoengineering\.com
+RewriteRule ^(.*)$ https://www.chemicalengineeringequipment.com/$1 [R,L]
+ErrorDocument 404 https://chemicalengineeringequipment.com
+Redirect 301 /contact_us  https://chemicalengineeringequipment.com/contact-us.php
+Redirect 301 /about_us  https://chemicalengineeringequipment.com/about-us.php
+Redirect 301 /careers  https://chemicalengineeringequipment.com/career.php
+Redirect 301 /blog  https://chemicalengineeringequipment.com/
+Redirect 301 /about-us.php/vision  https://chemicalengineeringequipment.com/about-us.php
+Redirect 301 /agitator-mixer  https://chemicalengineeringequipment.com/agitator-mixer.php
+Redirect 301 /plunger-pump  https://chemicalengineeringequipment.com/plunger-pump.php
+Redirect 301 /about-us.php/mission  https://chemicalengineeringequipment.com/about-us.php
+Redirect 301 /electronic-dosing-pump  https://chemicalengineeringequipment.com/electronic-dosing-pump.php
+Redirect 301 /product/product_detail/14  https://chemicalengineeringequipment.com/our-products.php
+Redirect 301 /sda-injection-skid  https://chemicalengineeringequipment.com/our-products.php
+Redirect 301 /product/product_detail/plunger-pump  https://chemicalengineeringequipment.com/plunger-pump.php
+Redirect 301 /progressive-cavity-screw-pump  https://chemicalengineeringequipment.com/progressive-cavity-screw-pump.php
+Redirect 301 /skid-mounted-injection-packages  https://chemicalengineeringequipment.com/skid-mounted-injection-packages.php
+Redirect 301 /hydraulically-operated-diaphragm-pump  https://chemicalengineeringequipment.com/hydraulically-operated-diaphragm-pump.php
+Redirect 301 /mechanically-actuated-diaphragm-pump  https://chemicalengineeringequipment.com/mechanically-actuated-diaphragm-pump.php
+Redirect 301 /An-Ultimate-Guide-For-Dosing-Pump  https://chemicalengineeringequipment.com/
+Redirect 301 /product/product_detail/progressive-cavity-screw-pump  https://chemicalengineeringequipment.com/progressive-cavity-screw-pump.php
+Redirect 301 /3bksvn/5ac631-humboldt-space-juice  https://chemicalengineeringequipment.com/
+Redirect 301 /3bksvn/5ac631-girls-classic-league  https://chemicalengineeringequipment.com/
+Redirect 301 /i3mp0v9/3113d9-famous-irish-kings  https://chemicalengineeringequipment.com/
+Redirect 301 /i3mp0v9/3113d9-liverpool-echo-complaints  https://chemicalengineeringequipment.com/
+Redirect 301 /3bksvn/5ac631-urns-for-dad  https://chemicalengineeringequipment.com/
+Redirect 301 /i3mp0v9/3113d9-swarovski-jewelry-outlet  https://chemicalengineeringequipment.com/
+Redirect 301 /i3mp0v9/3113d9-army-acceptance-letter  https://chemicalengineeringequipment.com/
+Redirect 301 /3bksvn/5ac631-animal-organizations-canada  https://chemicalengineeringequipment.com/
+Redirect 301 /i3mp0v9/3113d9-phishing-calls-report  https://chemicalengineeringequipment.com/
+Redirect 301 /i3mp0v9/3113d9-hummingbird-south-texas  https://chemicalengineeringequipment.com/
+Redirect 301 /i3mp0v9/3113d9-bath-central-zone  https://chemicalengineeringequipment.com/
+Redirect 301 /3bksvn/5ac631-strawberry-bliss-strain  https://chemicalengineeringequipment.com/
+Redirect 301 /3bksvn/5ac631-southampton-population-2020  https://chemicalengineeringequipment.com/
+Redirect 301 /i3mp0v9/3113d9-celebrity-mashup-trivia  https://chemicalengineeringequipment.com/
+Redirect 301 /3bksvn/5ac631-blaze-vape-pen  https://chemicalengineeringequipment.com/
+Redirect 301 /3bksvn/5ac631-halloween-donut-jokes  https://chemicalengineeringequipment.com/
+Redirect 301 /assets/front_end/img/Brochure_pocket.pdf  https://chemicalengineeringequipment.com/pdf/Brochure_pocket.pdf
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php74” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php74___lsphp .php .php7 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

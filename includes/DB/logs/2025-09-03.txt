@@ -1,0 +1,8 @@
+Time : 20:22:33
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 20:22:32
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 06:17:12
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)

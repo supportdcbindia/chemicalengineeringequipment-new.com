@@ -1,0 +1,31 @@
+.d-none {
+    display: none;
+}
+
+.f-right {
+    float: right;
+}
+
+.error {
+    color: red;
+}
+
+
+/* view page */
+
+.form-group-view {
+    display: flex;
+    padding: 10px;
+    border-bottom: 1px dotted;
+}
+
+.fvalue img {
+    width: 170px !important;
+}
+
+
+/* TinyMce */
+
+.mce-notification.mce-has-close {
+    display: none;
+}

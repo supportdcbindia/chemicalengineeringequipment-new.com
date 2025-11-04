@@ -1,0 +1,134 @@
+Time : 17:38:40
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 17:16:35
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 16:52:23
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 16:27:26
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 16:03:00
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 15:39:44
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 15:16:18
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 14:51:56
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 14:28:12
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 14:04:35
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 13:40:19
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 13:16:11
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 12:52:55
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 12:29:48
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 12:05:49
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 11:42:13
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 11:19:17
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 10:55:58
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 10:32:26
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 10:08:53
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 09:44:58
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 09:21:50
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 08:58:07
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 08:34:09
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 08:10:02
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 07:46:40
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 07:22:48
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 06:58:49
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 06:33:41
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 06:07:51
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 05:41:51
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 05:14:43
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 04:46:10
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 04:18:17
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 04:18:15
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 03:50:34
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 03:21:58
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 03:21:57
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 02:53:46
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 02:25:04
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 01:56:25
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 01:27:47
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 00:58:59
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 00:29:57
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)
+
+Time : 00:00:59
+SQLSTATE[HY000] [1045] Access denied for user 'u545326384_verito'@'localhost' (using password: YES)

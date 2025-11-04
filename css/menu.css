@@ -1,0 +1,81 @@
+.mBmW{z-index:999;margin-top:1%;margin-right:3%}
+.hBrief .wrapper,.mainNav>ul{text-align:center;max-width:900px}
+.navOl{position:absolute;right:0;bottom:0;z-index:3999;background:#000}
+.navOl.close{opacity:0;visibility:hidden}
+.navOl.open{opacity:.8;visibility:visible}
+.mainNav{padding:1% 10%;text-align:center;position:fixed;right:0;bottom:0;z-index:4999;width:100%;height:100%;float:left;background:rgba(209,221,230,.95)}
+.mainNav>ul{display:inline-block}
+.mainNav>ul>li{padding-bottom:20px}
+.mainNav ul li a{color:#fff;font-size:22px;font-weight:500;letter-spacing:4px;display:inline-block;padding:2px 0;font-family:'Poppins',sans-serif;text-transform:uppercase}
+.mainNav ul li ul{padding-top:10px}
+.mainNav ul li ul li{display:inline-block;padding:0 15px;position:relative}
+.mainNav ul li ul li:before{width:8px;height:8px;position:absolute;content:"";top:14px;left:-5px;background:#144268;border-radius:50%}
+.mainNav ul li ul li:first-child:before{display:none}
+.mainNav ul li li a{font-size:18px;color:#fff;text-transform:none;padding-bottom:0px;letter-spacing:1px}
+.mnu_ul li a{text-transform:none!important}
+.mainNav ul li a:hover{color:#12345c;text-decoration:underline}
+.mainNav>ul>li>a.active{color:#12345c;text-decoration:underline}
+.mainNav.close{opacity:0;visibility:hidden;z-index:-1}
+.mainNav.open{opacity:1;visibility:visible;display:block;z-index:5999;overflow:hidden}
+.nav-toggle{width:40px;float:left;height:40px;display:inline-block;font-size:30px;color:#fff;cursor:pointer;text-decoration:none;opacity:1;position:relative;z-index:9999;left:-5px;margin-top:10px}
+.nav-toggle:hover{opacity:1}
+.nav-toggle span{width:30px;height:5px;display:block;position:absolute;left:8px;background:#252525;border-radius:10px;transition:all .5s ease 0s;-webkit-transition:all .5s ease 0s;-moz-transition:all .5s ease 0s}
+.nav-toggle span:first-child{top:10px;-webkit-transform:rotate(0);-ms-transform:rotate(0);transform:rotate(0)}
+.nav-toggle span:nth-child(2){top:18px;opacity:1;filter:alpha(opacity=100)}
+.nav-toggle span:last-child{top:26px;-webkit-transform:rotate(0);-ms-transform:rotate(0);transform:rotate(0)}
+.nav-toggle.active span:first-child{top:18px;left:8px;width:30px;-webkit-transform:rotate(45deg);-ms-transform:rotate(45deg);transform:rotate(45deg)}
+.nav-toggle.active span:nth-child(2){top:18px;width:30px;left:3px;opacity:0;filter:alpha(opacity=0)}
+.nav-toggle.active span:last-child{top:18px;left:8px;width:30px;-webkit-transform:rotate(-45deg);-ms-transform:rotate(-45deg);transform:rotate(-45deg)}
+.nav-toggle:before{content:'MENU';color:#252525;font-size:15px;font-weight:700;font-style:normal;position:absolute;top:13px;left:-45px;/*-webkit-animation-name:blinker;-webkit-animation-duration:2s;-webkit-animation-timing-function:linear;-webkit-animation-iteration-count:infinite;-moz-animation-name:blinker;-moz-animation-duration:2s;-moz-animation-timing-function:linear;-moz-animation-iteration-count:infinite;animation-name:blinker;animation-duration:2s;animation-timing-function:linear;animation-iteration-count:infinite*/}
+.brdrHdng h3:after,.footTop .tools a:before,.vMmain i:after,.vMmain i:before,.vMmain span:before,.whyUsMain ul li:before{content:''}
+@-moz-keyframes blinker{
+    0%,100%{opacity:1}
+    50%{opacity:0}
+}
+@-webkit-keyframes blinker{
+    0%,100%{opacity:1}
+    50%{opacity:0}
+}
+@keyframes blinker{
+    0%,100%{opacity:1}
+    50%{opacity:0}
+}
+.is-sticky .nav-toggle span{background:#fff}
+.is-sticky .nav-toggle:before{color:#fff}
+.nav-toggle.active span{background:#000}
+.nav-toggle.active:before{color:#000}
+.is-sticky .topOptWrap{padding-top:23px}
+.animAll{-webkit-transition:all .3s ease-in-out;-moz-transition:all .3s ease-in-out;-o-transition:all .3s ease-in-out;transition:all .3s ease-in-out}
+.mnu_hdlnk{font-family:'Poppins',sans-serif;font-size:19px;letter-spacing:0.06em;text-transform:uppercase;display:block;color:#000;font-weight:bold}
+.mnu_ul{margin-top:25px}
+.mnu_ul li{margin-bottom:10px}
+.mainNav ul li a{font-family:'Poppins',sans-serif;font-size:16px;letter-spacing:0.06em;color:#414141}
+.mainNav ul li:hover a,.mnu_hdlnk:hover{color:#000}
+.mnu_logo{margin-bottom:6%}
+.mainNav{opacity:0;visibility:hidden;-webkit-transition:opacity 0.5s,visibility 0s 0.5s;transition:opacity 0.5s,visibility 0s 0.5s}
+.mainNav.open{opacity:1;visibility:visible;-webkit-transition:opacity 0.5s;transition:opacity 0.5s}
+.mainNav{-webkit-perspective:auto;perspective:auto}
+.mainNav ul{opacity:0.4;-webkit-transform:translateY(-25%) rotateX(35deg);transform:translateY(-25%) rotateX(35deg);-webkit-transition:-webkit-transform 0.5s,opacity 0.5s;transition:transform 0.5s,opacity 0.5s}
+.mainNav.open ul{opacity:1;-webkit-transform:rotateX(0deg);transform:rotateX(0deg)}
+.mainNav.close ul{}
+.menu_social{display:inline-block}
+.smm_div{display:inline-block}
+.smm_div a{width:41px;float:left;position:relative;margin-right:10px}
+.smm_div a:last-child{margin-right:0}
+.smm_div a span{width:41px;float:left;height:40px;background:url('../images/smm-icons.png') no-repeat}
+.fb{background-position:0px 0px!important}
+.tw{background-position:-45px 0px!important}
+.gp{background-position:-88px 0px!important}
+.yt{background-position:-131px 0px!important}
+.smm_div a:hover span{opacity:0.7}
+@media all and (max-width:1024px){
+}
+@media all and (max-width:995px){
+}
+@media all and (max-width:767px){
+    .mainNav>ul>li{padding-bottom:5px}
+    .mainNav ul li a{font-size:18px}
+    .mainNav ul li li a{font-size:15px}
+}
+@media all and (max-width:479px){
+}

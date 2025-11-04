@@ -1,0 +1,635 @@
+<?php include "header.php"; ?>
+<!-- ===========breadcrumb start============ -->
+<div class="heading-image">
+    <img src="img/breadcrumb/clients.jpg" alt="" />
+    <div class="heading-image-inner">
+        <nav aria-label="breadcrumb" class="breadcrumb-bg">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.php">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Our Clients</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+<!-- ===========breadcrumb   end============ -->
+<div class="page-section section-three-columns bg-white padding-top padding-bottom">
+    <div class="container">
+        <div class="large-6 medium-6 columns mo-animate" data-animate="fadeInLeft">
+            <div id="left-tab">
+                <ul class="resp-tabs-list">
+                    <li><i class="fa fa-long-arrow-right"></i> Oil & Gas </li>
+                    <li><i class="fa fa-long-arrow-right"></i> Water</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Goverment</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Overseas</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Mineral & Mining</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Chemical & Fertilizer</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Power</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Steel</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Distillery</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Textile</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Automobile</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Dairy , Food , Agro</li>
+                    <li><i class="fa fa-long-arrow-right"></i> Paper</li>
+                </ul>
+                <!-- tab container -->
+                <div class="resp-tabs-container">
+                    <div class="oil">
+                        <div class="row">
+                            <div class="inner-box-shadow font13 lheight20">
+                                <div class="row">
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/oil-and-gas/iocl.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">IOCL</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/oil-and-gas/hpcl.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">HPCL</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/oil-and-gas/reliance.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Reliance</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/oil-and-gas/nayara-energy.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Nayara Energy</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/oil-and-gas/bpcl.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">BPCL</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/oil-and-gas/ongc.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">ONGC</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="Water">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/thermax.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Thermax</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/ion-exchange.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Ion Exchange</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/lt.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">L&T</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/wipro-water.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Wipro Water</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/shapoorji.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Shapoorji</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/adani-water.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Adani Water</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/nalco-water.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">NALCO Water</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/prag.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Praj</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/dubai-water-board.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Dubai Water Board</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/water/srilankan-water-board.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Srilanka Water Board</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="government">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/jjm.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">JJM</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/delhi-jal-board.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Delhi Jal Board</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/up-jal-nigam.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">UP Jal Nigam</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/nmdc.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">NMDC</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/gwssb.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">GWSSB</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/bwssb.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">BWSSB</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/kwbbs.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">KWSSB</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/gnfc.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">GNFC</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/isro.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">ISRO</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/iit.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">IIT</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/barc.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">BARC</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/west-bengal-water.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">West Bengal Water</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/hmwssb.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">HMWSSB</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/odisa-water.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Odisa Water</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/government/maharashtra-jivan-pradhikaran.webp"
+                                        alt="image" class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Maharashtra Jivan Pradhikaran</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/oil-and-gas/npcil.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">NPCIL</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="overseas">
+                        <div class="row">
+                            <div class="inner-box-shadow font13 lheight20">
+                                <div class="row">
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/saudi-aramco.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Saudi Aramco, <br>Saudi Arabia</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/saipem.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Saipem, <br>Italy</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/perdaman-chemicals.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Perdaman Chemicals & Fertilisers, Australia</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/daleel-petroleum.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Daleel Petroleum, <br>Oman</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/shell.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Shell Petroleum,USA</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/kuwait-oil-company.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Kuwait Oil Company(KOC), Kuwait</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/tawke-gas-injection.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Tawke Gas injection facility, Iraq</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/vedanta-zinc-international.webp"
+                                            alt="image" class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Vedanta Zinc International (BMM), South Africa</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/oq.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">OQ Exploration & Product, Oman</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/qatar-fertiliser-company.webp"
+                                            alt="image" class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Qatar Fertiliser Company, Qatar</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/bashundhara-group.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Basundhara, B'desh</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/north-caspian-oil-company.webp"
+                                            alt="image" class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">North Caspian Oil Company, Kazakhstan</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/emirates-national-oil-company.webp"
+                                            alt="image" class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Emirates National Oil Company, UAE</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/bashudhara.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Basundhara Oil & Gas, B'desh</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/hyundai-engineering.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Hyundai Engineering & Construction Limited, South Korea
+                                        </h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                        <img src="img/inner-page-client/overseas/dubai-water-board.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Dubai Water Board</h3>
+                                    </div>
+                                    <div class="col-md-3 col-sm-3 col-xs-6 mb-31 clearfix">
+                                        <img src="img/inner-page-client/overseas/srilankan-water-board.webp" alt="image"
+                                            class="img-rounded img-fluid single-brand">
+                                        <h3 class="clienttitle">Srilankan Water Board</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mineral-and-mining">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/mineral-and-mining/vedanta-zinc-international.webp"
+                                        alt="image" class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Vedanta Zinc International (BMM), South Africa</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/mineral-and-mining/tega-macally-minerals.webp"
+                                        alt="image" class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Tega McNally Minerals Limited </h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/mineral-and-mining/takraf-group.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">TAKRAF Group (DELKOR)</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/mineral-and-mining/kundan-group.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Kundan Group</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chemical-and-fertilizer">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/chemical-and-fertilizer/tata-chemicals.webp"
+                                        alt="image" class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Tata Chemicals</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/chemical-and-fertilizer/glenmark.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Glenmark</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/chemical-and-fertilizer/deepak-group.webp"
+                                        alt="image" class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Deepak Group</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/chemical-and-fertilizer/srf.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">SRF</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/chemical-and-fertilizer/jubilant.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Jubilant</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/chemical-and-fertilizer/chambal-fertilizer.webp"
+                                        alt="image" class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Chambal Fertilizer</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/chemical-and-fertilizer/iffco.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">IFFCO</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="power">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/power/ntpc.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">NTPC</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/power/bhel.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">BHEL</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/power/bgr-energy.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">BGR Energy</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/power/adani-power.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Adani Power</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/power/lt-power.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">L&T Power</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/power/jaypee-power.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Jaypee Power</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/power/first-solar.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">First Solar</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/power/tata-solar.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Tata Solar</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/power/hindalco.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Hindalco</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="steel">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/steel/tata-steel.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Tata Steel</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/steel/jsw-steel.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">JSW</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/steel/sail.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">SAIL</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/steel/hyundai-steel.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Hyundai Steel India Ltd</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/steel/jindal.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Jindal Steel</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="distillery">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/distillery/praj.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Praj</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/distillery/radico-khaitan.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Radico Khaitan</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/distillery/carlsberg.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Carlsberg</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/distillery/united-breweries.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">United Breweries</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/distillery/coca-cola.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Coca cola</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="textile">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/textile/arvind.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Arvind</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/textile/welspun.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Welspun</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/textile/chiripal.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Chiripal</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/textile/reliance-olyster.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Reliance Polyster</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/textile/bhilosa.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Bhilosa</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/textile/grasim.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Grasim</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="automobile">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/automobile/honda.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Honda</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/automobile/hyundai.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Hyundai</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/automobile/mahindra.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Mahindra</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/automobile/tvs.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">TVS</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/automobile/maruti-suzuki.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Maruti Suzuki</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dairy-food-agro">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/dairy-food-agro/amul.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Amul</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/dairy-food-agro/sumul.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Sumul</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/dairy-food-agro/patanjali.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Patanjali</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/dairy-food-agro/hul.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">HUL</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/dairy-food-agro/alfa-laval.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Alfa Laval</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/dairy-food-agro/bunge.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Bunge</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/dairy-food-agro/dhanuka.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Dhanuka Agritech</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="Paper">
+                        <div class="inner-box-shadow">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/paper/jk-paper.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">JK paper</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/paper/itc.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">ITC</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/paper/nr-agarwal.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">NR Agarwal</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/paper/nepal-pump.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Nepal Pump</h3>
+                                </div>
+                                <div class="col-md-3 col-sm-3 col-xs-6 mb-31">
+                                    <img src="img/inner-page-client/paper/banknote.webp" alt="image"
+                                        class="img-rounded img-fluid single-brand">
+                                    <h3 class="clienttitle">Banknote Paper Mill</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end tab container -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<?php include "footer.php"; ?>
